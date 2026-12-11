@@ -155,7 +155,7 @@ in the same job. Videos were checked by eye (the accuracy gate).
 Total = VAE encode + denoise + VAE decode + mp4 write. Text encode is measured separately
 (second, warm encode of both prompts) and is not in the total.
 
-## trn3 (`trn3-dev1.48xlarge`, 2 devices, LNC2, TP8), branch `latency_loop`
+## trn3 (`trn3.48xlarge`, 2 devices, LNC2, TP8), branch `latency_loop`
 
 Same spec (368x480, 21 frames, 10 steps, batched CFG). Latency = run 3 and 4 of 4 in one process
 (compile and the first loaded runs excluded). Block = the DiT block NEFF (400 executions per
