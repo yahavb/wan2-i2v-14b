@@ -104,7 +104,7 @@ Key environment variables in the job manifest:
 
 Uses the latest Neuron DLC with new NKI APIs (`import nki` top-level):
 ```
-421672808698.dkr.ecr.us-east-1.amazonaws.com/concourse-release-0461d3b:latest
+public.ecr.aws/neuron/torch-neuronx:2.14.0-neuronx-py314-sdk2.33.0-ubuntu26.04
 ```
 
 ## Scaling Up
