@@ -37,7 +37,7 @@ spec:
         app: wan2-i2v-14b-serve
     spec:
       nodeSelector:
-        node-type: trn3-dev1
+        node-type: trn3
       resourceClaims:
         - name: neurons
           resourceClaimTemplateName: l-lnc2
