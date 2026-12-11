@@ -12,7 +12,7 @@ spec:
     spec:
       restartPolicy: Never
       nodeSelector:
-        node-type: trn3-dev1
+        node-type: trn3
       resourceClaims:
         - name: neurons
           # One Neuron device at LNC2 (4 logical cores, TP 4). Alternatives:
@@ -23,7 +23,7 @@ spec:
           resourceClaimTemplateName: s-lnc2
       containers:
         - name: inference
-          image: 421672808698.dkr.ecr.us-east-1.amazonaws.com/concourse-release-0461d3b:latest
+          image: public.ecr.aws/neuron/torch-neuronx:2.14.0-neuronx-py314-sdk2.33.0-ubuntu26.04
           imagePullPolicy: Always
           command:
             - /bin/bash
@@ -447,7 +447,7 @@ spec:
             - name: FRAME_NUM
               value: "21"
             - name: INSTANCE_TYPE
-              value: "trn3-dev1.48xlarge"
+              value: "trn3.48xlarge"
             - name: LNC_CONFIG
               value: "LNC2"
             - name: NUM_NEURON_DEVICES
